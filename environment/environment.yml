@@ -1,0 +1,25 @@
+name: cive5397
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  # floors, not exact pins: unpinned gdal and rasterio can stall the conda-forge solver
+  - rasterio>=1.3
+  - pyproj>=3.6
+  - h5py
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - laspy[lazrs]>=2.5
+      - cloth-simulation-filter>=1.1
+      - pykrige>=1.7
+      - sliderule>=4.0
+# CIVE 5397/7397 Digital Terrain Modelling · course environment for Labs 0 to 5
+# Create:   conda env create -f environment.yml
+# Activate: conda activate cive5397
+# Check:    jupyter lab, then run lab0-environment-check.ipynb from the top
